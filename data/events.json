@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -15,39 +15,6 @@
       "dateEnd": "2027-01-17"
     },
     {
-      "date": "2026-07-18",
-      "title": "あっちにもこっちにも！寄生虫のせかい",
-      "venue": "蒲郡市生命の海科学館",
-      "city": "",
-      "category": "科学・自然",
-      "note": "",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event/125815",
-      "dateEnd": "2026-11-29"
-    },
-    {
-      "date": "2026-07-18",
-      "title": "もっと深堀り！寄生虫は十人十色！？",
-      "venue": "蒲郡市生命の海科学館",
-      "city": "",
-      "category": "科学・自然",
-      "note": "",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event/125816",
-      "dateEnd": "2026-11-29"
-    },
-    {
-      "date": "2026-09-05",
-      "title": "物産学への招待",
-      "venue": "西尾市岩瀬文庫",
-      "city": "西尾市",
-      "category": "展覧会",
-      "note": "",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event/127632",
-      "dateEnd": "2026-11-29"
-    },
-    {
       "date": "2026-09-11",
       "dateEnd": "2027-02-28",
       "title": "企画展「日本のモータリゼーション」",
@@ -57,17 +24,6 @@
       "note": "クルマ好きにもデザイン好きにも楽しめる、日本の自動車社会史を辿る企画展。",
       "src": "eplus",
       "url": "https://eplus.jp/sf/detail/4307180002-P0030002P021001"
-    },
-    {
-      "date": "2026-09-19",
-      "dateEnd": "2026-11-29",
-      "title": "ゴッホの跳ね橋と印象派の画家たち ヴァルラフ=リヒャルツ美術館所蔵",
-      "venue": "名古屋市美術館",
-      "city": "名古屋市",
-      "category": "絵画",
-      "note": "ドイツの名門コレクションからゴッホ・印象派の名品が来日。",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/72950/"
     },
     {
       "date": "2026-09-19",
@@ -213,28 +169,6 @@
       "url": "https://artscape.jp/exhibitions/32767/"
     },
     {
-      "date": "2026-10-16",
-      "dateEnd": "2026-11-29",
-      "title": "ヒロアカカフェ \"WE ARE HERO HOLICS\"",
-      "venue": "BOX cafe&space グローバルゲート名古屋1号店",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/heroaca-cafe-we-are-hero-holics-box-cafe-2026/"
-    },
-    {
-      "date": "2026-10-17",
-      "dateEnd": "2026-11-29",
-      "title": "四季にうたえば 出光美術館名品展",
-      "venue": "岡崎市美術博物館",
-      "city": "岡崎市",
-      "category": "絵画・古美術",
-      "note": "長期休館からの再開後を飾る、出光美術館の名品による企画展。",
-      "src": "outermost",
-      "url": "https://www.outermosterm.com/2026-2027-chubu-exhibition-schedule/"
-    },
-    {
       "date": "2026-10-23",
       "dateEnd": "2027-02-28",
       "title": "和紙を知る　ILLUSION　柴崎幸次のあかり",
@@ -346,28 +280,6 @@
     },
     {
       "date": "2026-11-14",
-      "title": "国宝 源氏物語絵巻 横笛・宿木（二）｜特別公開",
-      "venue": "徳川美術館",
-      "city": "名古屋市",
-      "category": "展覧会",
-      "note": "",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/81882/",
-      "dateEnd": "2026-11-29"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "戦姫絶唱シンフォギアXV 15th Anniversary POP UP STORE in LOFT 愛知会場 栄ロフト",
-      "venue": "栄ロフト 6階 バラエティ雑貨売場",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/symphogear-xv-15th-popup-store-loft-2026-2027/",
-      "dateEnd": "2026-11-29"
-    },
-    {
-      "date": "2026-11-14",
       "dateEnd": "2026-12-01",
       "title": "稲吉オサム 陶50",
       "venue": "ギャラリーサンセリテ",
@@ -409,17 +321,6 @@
       "note": "人気マンガ・アニメ『BLEACH』のコラボカフェ。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/bleach-cafe-the-guest-cafe-osaka-nagoya-2026/"
-    },
-    {
-      "date": "2026-11-21",
-      "dateEnd": "2026-11-29",
-      "title": "ゴシックは魔法乙女 コラボカフェ",
-      "venue": "BLUE LEAF CAFÉ 名古屋店（タカシマヤゲートタワーモール2F）",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "名古屋店はドリンクのみ（フード販売なし）。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/gomaotsu-blue-leaf-cafe-2026/"
     },
     {
       "date": "2026-11-21",
@@ -794,6 +695,17 @@
       "note": "原作20周年記念。開催店舗は変更の場合あり。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/jormungand-20th-anniv-hub-collabo-2027/"
+    },
+    {
+      "date": "2027-01-13",
+      "title": "ドベとノラ POP UP STORE ～犬がくれた優しい世界へ。～",
+      "venue": "三省堂書店名古屋本店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/dobe-to-nora-yasashii-sekai-popup-store-5venues-2026/",
+      "dateEnd": "2027-02-07"
     },
     {
       "date": "2027-01-16",
