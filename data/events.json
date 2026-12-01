@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -467,6 +467,17 @@
     },
     {
       "date": "2026-12-04",
+      "title": "こどものおもちゃ POP UP STORE in ロフト vol.2",
+      "venue": "栄ロフト",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/kodocha-muffler-jacket-add-info-popup-loft-vol2-2026/",
+      "dateEnd": "2026-12-20"
+    },
+    {
+      "date": "2026-12-04",
       "dateEnd": "2026-12-13",
       "title": "ガールズバンドクライ POP UP SHOP",
       "venue": "メロンブックス名古屋店",
@@ -543,6 +554,17 @@
       "url": "https://collabo-cafe.com/events/collabo/osamu-goods-50th-exhibition-nagoya-2026-2027/"
     },
     {
+      "date": "2026-12-11",
+      "title": "うちゃ ポップアップストア in ヴィレヴァン全国6店舗",
+      "venue": "ヴィレッジヴァンガード mozo ワンダーシティ店",
+      "city": "",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/ucha-pop-up-store-village-v-2026/",
+      "dateEnd": "2027-01-15"
+    },
+    {
       "title": "ちいかわベーカリー NAGOYA POP UP SHOP",
       "date": "2026-12-11",
       "dateEnd": "2027-01-11",
@@ -596,6 +618,17 @@
       "note": "高畑勲・宮崎駿の初期作品「パンダコパンダ」の設定画・原画を紹介する体験型展覧会。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/panda-kopanda-gengaten-tenjikai-nagoya-parco-2026/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "夢色パティシエール ポップアップストア in ロフト全国4店舗",
+      "venue": "栄ロフト",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/yumepati-pop-up-store-loft-2026/",
+      "dateEnd": "2026-12-27"
     },
     {
       "date": "2026-12-12",
@@ -706,6 +739,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/dobe-to-nora-yasashii-sekai-popup-store-5venues-2026/",
       "dateEnd": "2027-02-07"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "20世紀北欧デザインの巨匠 スティグ・リンドベリ展",
+      "venue": "愛知県陶磁美術館",
+      "city": "瀬戸市",
+      "category": "工芸・陶芸",
+      "note": "",
+      "src": "museum_or_jp",
+      "url": "https://www.museum.or.jp/event/127961",
+      "dateEnd": "2027-03-14"
     },
     {
       "date": "2027-01-16",
