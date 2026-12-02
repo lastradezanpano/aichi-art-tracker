@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -277,17 +277,6 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127599",
       "dateEnd": "2026-12-25"
-    },
-    {
-      "date": "2026-11-14",
-      "dateEnd": "2026-12-01",
-      "title": "稲吉オサム 陶50",
-      "venue": "ギャラリーサンセリテ",
-      "city": "豊橋市",
-      "category": "工芸・陶芸",
-      "note": "",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/80850/"
     },
     {
       "title": "薬屋のひとりごと × グラッテ ハロウィン",

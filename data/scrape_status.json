@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-03",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 20,
+      "scraped": 19,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -16,13 +16,11 @@
       "ok": true,
       "scraped": 24,
       "error": null,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "20世紀北欧デザインの巨匠 スティグ・リンドベリ展"
-      ],
+      "added_titles": [],
       "needs_review": []
     },
     "原画展.info": {
@@ -40,16 +38,22 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 3,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "こどものおもちゃ POP UP STORE in ロフト vol.2",
-        "夢色パティシエール ポップアップストア in ロフト全国4店舗",
-        "うちゃ ポップアップストア in ヴィレヴァン全国6店舗"
-      ],
+      "added_titles": [],
       "needs_review": [
+        {
+          "title": "BBNEXDO × GiGO 12月18日より限定景品とたい焼き登場!",
+          "url": "https://collabo-cafe.com/events/collabo/boynextdoor-bbnexdo-shop-tieup-gigo-2026/",
+          "reason": "会場が愛知か判断できない: 対象店舗(特設ページで案内)"
+        },
+        {
+          "title": "ヘタリア カフェ in 名古屋・大阪・池袋 1月7日よりコラボ開催!",
+          "url": "https://collabo-cafe.com/events/collabo/hetalia-cafe-smile-base-cafe-2027/",
+          "reason": "会場が確定していない: 店舗ページ"
+        },
         {
           "title": "劇場版 薬屋のひとりごと カフェ 12月11日より4店舗で順次開催!",
           "url": "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-cafe-boxcafe-2026-2027/",
