@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-04",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 19,
+      "scraped": 20,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -38,12 +38,24 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1"
+      ],
       "needs_review": [
+        {
+          "title": "ボンボンドロップシール POP UP in 13会場 2027年1月より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/bonbon-drop-seal-2nd-popup-store-2027/",
+          "reason": "会場が確定していない: 全国13会場(大阪・新宿・仙台・広島・博多・札幌・京都・金沢・名古屋・上野・熊本・徳島・有楽町)"
+        },
+        {
+          "title": "物語シリーズ ポップアップストア in 名古屋 12月11日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/monogatari-alice-popup-store-sanseido-nagoya-2026/",
+          "reason": "愛知の会場が複数(2か所)"
+        },
         {
           "title": "BBNEXDO × GiGO 12月18日より限定景品とたい焼き登場!",
           "url": "https://collabo-cafe.com/events/collabo/boynextdoor-bbnexdo-shop-tieup-gigo-2026/",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -684,6 +684,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/gakuen-idolmaster-gearbeat-concerto-popup-2026/",
       "dateEnd": "2027-01-11"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1",
+      "venue": "THE GUEST CAFE BY PARCO 名古屋PARCO店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/jojo-cafe-by-parco-vol1-2026/",
+      "dateEnd": "2027-02-15"
     },
     {
       "title": "にじさんじカフェ in SWEETS PARADISE 第17弾",
