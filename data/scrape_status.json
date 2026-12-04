@@ -3,13 +3,15 @@
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 20,
+      "scraped": 21,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "名づけようのないバザール"
+      ],
       "needs_review": []
     },
     "インターネットミュージアム": {
@@ -38,13 +40,11 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1"
-      ],
+      "added_titles": [],
       "needs_review": [
         {
           "title": "ボンボンドロップシール POP UP in 13会場 2027年1月より開催!",
