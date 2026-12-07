@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -24,17 +24,6 @@
       "note": "クルマ好きにもデザイン好きにも楽しめる、日本の自動車社会史を辿る企画展。",
       "src": "eplus",
       "url": "https://eplus.jp/sf/detail/4307180002-P0030002P021001"
-    },
-    {
-      "date": "2026-09-19",
-      "dateEnd": "2026-12-06",
-      "title": "所蔵茶道具展　茶碗をめぐる見立てと連想",
-      "venue": "桑山美術館",
-      "city": "名古屋市",
-      "category": "茶道具・工芸",
-      "note": "所蔵の茶碗を通して「見立て」と「連想」を読み解く企画展。",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/79341/"
     },
     {
       "date": "2026-09-26",
@@ -126,17 +115,6 @@
     },
     {
       "date": "2026-10-10",
-      "dateEnd": "2026-12-06",
-      "title": "企画展「戦国を生きる 細川家と永青文庫の名宝」",
-      "venue": "豊田市博物館",
-      "city": "豊田市",
-      "category": "歴史・工芸",
-      "note": "細川家伝来の美術品を収める永青文庫の名品を紹介。",
-      "src": "aichinow",
-      "url": "https://aichinow.pref.aichi.jp/events/detail/4140/"
-    },
-    {
-      "date": "2026-10-10",
       "dateEnd": "2026-12-20",
       "title": "夢見る建築―中国古代の明器に宿る建築の断片",
       "venue": "愛知県陶磁美術館",
@@ -156,17 +134,6 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127633",
       "dateEnd": "2027-01-11"
-    },
-    {
-      "date": "2026-10-10",
-      "dateEnd": "2026-12-06",
-      "title": "重文「渡辺崋山像」保存修理記念 企画展「未来へつなぐ、重要文化財渡辺崋山関係資料」",
-      "venue": "田原市博物館",
-      "city": "田原市",
-      "category": "絵画・歴史",
-      "note": "保存修理を終えた重要文化財「渡辺崋山像」を記念公開。",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/32767/"
     },
     {
       "date": "2026-10-23",
@@ -222,17 +189,6 @@
       "note": "米国人収集家ウィリアム・ビゲローの「幻のコレクション」がまとまって公開される貴重な機会。",
       "src": "apmoa",
       "url": "https://apmoa.museum/exhibition"
-    },
-    {
-      "date": "2026-11-03",
-      "dateEnd": "2026-12-06",
-      "title": "ハイキュー!! 冬の放課後カフェ",
-      "venue": "and GALLERY 名古屋1号店（大須・万松寺ビル1F）",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "全6店舗開催の一つ。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/haikyu-cafe-and-gallery-winter-2026/"
     },
     {
       "date": "2026-11-03",
@@ -541,6 +497,17 @@
       "note": "館内のコーヒーショップでコラボメニューあり",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/osamu-goods-50th-exhibition-nagoya-2026-2027/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "ワッチャプリマジ! POP UP SHOP はに～クリスマス駅",
+      "venue": "三省堂書店 名古屋本店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/primagi-honey-christmas-popup-sanseido-2026/",
+      "dateEnd": "2026-12-25"
     },
     {
       "date": "2026-12-11",

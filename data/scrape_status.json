@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 21,
+      "scraped": 19,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -14,7 +14,7 @@
     },
     "インターネットミュージアム": {
       "ok": true,
-      "scraped": 24,
+      "scraped": 22,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -38,11 +38,13 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "ワッチャプリマジ! POP UP SHOP はに～クリスマス駅"
+      ],
       "needs_review": [
         {
           "title": "ボンボンドロップシール POP UP in 13会場 2027年1月より開催!",
@@ -73,11 +75,6 @@
           "title": "ドラクエモンスターズ4 × スクエニカフェ 12月3日より4店舗で開催!",
           "url": "https://collabo-cafe.com/events/collabo/dragonquest-monsters4-sqex-cafe-2026-2027/",
           "reason": "会場欄が住所表記: 愛知県名古屋市中区錦3丁目19-21 安心お宿 Nagoya Man&Woman"
-        },
-        {
-          "title": "大穢 × グラッテ 12月24日よりSwitch発売記念で開催!",
-          "url": "https://collabo-cafe.com/events/collabo/ooe-cafe-gratte-switch-2026-2027/",
-          "reason": "1行に複数の会場: アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡"
         },
         {
           "title": "ユーリ!!! on ICE 10周年 グラッテ 12月8日より開催!",
