@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -299,17 +299,6 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127577",
       "dateEnd": "2027-05-15"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "BIGBANG 2026-2027 WORLD TOUR XX : COSMOS IN JAPAN POP-UP STORE",
-      "venue": "ジェイアール名古屋タカシマヤ",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/bigbang-xx-cosmos-popup-store-japan-2026/",
-      "dateEnd": "2026-12-07"
     },
     {
       "title": "SQUARE ENIX POP UP CAFE グランドメニュー",
@@ -708,6 +697,17 @@
       "url": "https://collabo-cafe.com/events/collabo/jormungand-20th-anniv-hub-collabo-2027/"
     },
     {
+      "date": "2027-01-09",
+      "title": "友澤健太郎展 「FLOWER CONTRAST」",
+      "venue": "STUDIO 894",
+      "city": "瀬戸市",
+      "category": "展覧会",
+      "note": "",
+      "src": "artscape",
+      "url": "https://artscape.jp/exhibitions/85270/",
+      "dateEnd": "2027-02-28"
+    },
+    {
       "date": "2027-01-13",
       "title": "ドベとノラ POP UP STORE ～犬がくれた優しい世界へ。～",
       "venue": "三省堂書店名古屋本店",
@@ -728,6 +728,17 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127961",
       "dateEnd": "2027-03-14"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "ちいかわぽけっと POP UP STORE",
+      "venue": "名古屋PARCO",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/chiikawa-pocket-5th-popup-store-2026/",
+      "dateEnd": "2027-01-31"
     },
     {
       "date": "2027-01-16",
@@ -838,6 +849,17 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127856",
       "dateEnd": "2027-12-05"
+    },
+    {
+      "date": "2028-01-03",
+      "title": "幕末土佐の天才絵師 絵金",
+      "venue": "愛知県美術館",
+      "city": "名古屋市",
+      "category": "展覧会",
+      "note": "",
+      "src": "artscape",
+      "url": "https://artscape.jp/exhibitions/85141/",
+      "dateEnd": "2028-03-05"
     }
   ],
   "collections": [

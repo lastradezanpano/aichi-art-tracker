@@ -1,15 +1,18 @@
 {
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 19,
+      "scraped": 24,
       "error": null,
-      "added": 0,
+      "added": 2,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "友澤健太郎展 「FLOWER CONTRAST」",
+        "幕末土佐の天才絵師 絵金"
+      ],
       "needs_review": []
     },
     "インターネットミュージアム": {
@@ -43,9 +46,14 @@
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [
-        "ワッチャプリマジ! POP UP SHOP はに～クリスマス駅"
+        "ちいかわぽけっと POP UP STORE"
       ],
       "needs_review": [
+        {
+          "title": "白銀の城 × グラッテ 第1弾 12月11日よりアニメイトで開催!",
+          "url": "https://collabo-cafe.com/events/collabo/silverpalace-cafe-gratte-1st-2026/",
+          "reason": "1行に複数の会場: アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡"
+        },
         {
           "title": "ボンボンドロップシール POP UP in 13会場 2027年1月より開催!",
           "url": "https://collabo-cafe.com/events/collabo/bonbon-drop-seal-2nd-popup-store-2027/",
@@ -75,6 +83,11 @@
           "title": "ドラクエモンスターズ4 × スクエニカフェ 12月3日より4店舗で開催!",
           "url": "https://collabo-cafe.com/events/collabo/dragonquest-monsters4-sqex-cafe-2026-2027/",
           "reason": "会場欄が住所表記: 愛知県名古屋市中区錦3丁目19-21 安心お宿 Nagoya Man&Woman"
+        },
+        {
+          "title": "大穢 × グラッテ 12月24日よりSwitch発売記念で開催!",
+          "url": "https://collabo-cafe.com/events/collabo/ooe-cafe-gratte-switch-2026-2027/",
+          "reason": "1行に複数の会場: アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡"
         },
         {
           "title": "ユーリ!!! on ICE 10周年 グラッテ 12月8日より開催!",
