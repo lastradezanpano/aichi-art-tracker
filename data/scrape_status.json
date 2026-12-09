@@ -1,18 +1,15 @@
 {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-09",
   "sources": {
     "artscape": {
       "ok": true,
       "scraped": 24,
       "error": null,
-      "added": 2,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "友澤健太郎展 「FLOWER CONTRAST」",
-        "幕末土佐の天才絵師 絵金"
-      ],
+      "added_titles": [],
       "needs_review": []
     },
     "インターネットミュージアム": {
@@ -41,14 +38,20 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 1,
+      "added": 2,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [
-        "ちいかわぽけっと POP UP STORE"
+        "9090 × ちいかわ 第二弾コラボ",
+        "HELLO KITTY’S SWEETS MARKET-Chocolate lovers-"
       ],
       "needs_review": [
+        {
+          "title": "ピンクハートジャム カフェ in 3都市 12月10日よりコラボ開催!",
+          "url": "https://collabo-cafe.com/events/collabo/phj-cafe-smile-base-cafe-2026/",
+          "reason": "会場が愛知か判断できない: 店舗ページ"
+        },
         {
           "title": "白銀の城 × グラッテ 第1弾 12月11日よりアニメイトで開催!",
           "url": "https://collabo-cafe.com/events/collabo/silverpalace-cafe-gratte-1st-2026/",
