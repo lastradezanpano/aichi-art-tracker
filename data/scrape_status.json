@@ -1,15 +1,18 @@
 {
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-10",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 24,
+      "scraped": 26,
       "error": null,
-      "added": 0,
+      "added": 2,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "所蔵企画展 祈りのありか",
+        "称名寺と時宗の宝物"
+      ],
       "needs_review": []
     },
     "インターネットミュージアム": {
@@ -38,15 +41,17 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 2,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "9090 × ちいかわ 第二弾コラボ",
-        "HELLO KITTY’S SWEETS MARKET-Chocolate lovers-"
-      ],
+      "added_titles": [],
       "needs_review": [
+        {
+          "title": "マケイン 小悪魔 POP UP SHOP in TSUTAYA 12月18日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/makeine-koakuma-tsutaya-popup-2026/",
+          "reason": "愛知の会場が複数(3か所)"
+        },
         {
           "title": "ピンクハートジャム カフェ in 3都市 12月10日よりコラボ開催!",
           "url": "https://collabo-cafe.com/events/collabo/phj-cafe-smile-base-cafe-2026/",

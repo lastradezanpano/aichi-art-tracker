@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -719,6 +719,17 @@
       "dateEnd": "2027-02-28"
     },
     {
+      "date": "2027-01-09",
+      "title": "所蔵企画展 祈りのありか",
+      "venue": "メナード美術館",
+      "city": "小牧市",
+      "category": "展覧会",
+      "note": "",
+      "src": "artscape",
+      "url": "https://artscape.jp/exhibitions/85172/",
+      "dateEnd": "2027-03-28"
+    },
+    {
       "date": "2027-01-13",
       "title": "ドベとノラ POP UP STORE ～犬がくれた優しい世界へ。～",
       "venue": "三省堂書店名古屋本店",
@@ -783,6 +794,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/toradora-kemomimi-maid-20th-fair-animate-2027/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "称名寺と時宗の宝物",
+      "venue": "碧南市藤井達吉現代美術館",
+      "city": "碧南市",
+      "category": "現代美術",
+      "note": "",
+      "src": "artscape",
+      "url": "https://artscape.jp/exhibitions/85369/",
+      "dateEnd": "2027-02-28"
     },
     {
       "date": "2027-01-27",
