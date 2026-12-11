@@ -1,29 +1,28 @@
 {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "sources": {
     "artscape": {
       "ok": true,
       "scraped": 26,
-      "error": null,
-      "added": 2,
-      "updated": 0,
-      "skipped_budget": 0,
-      "detail_errors": 0,
-      "added_titles": [
-        "所蔵企画展 祈りのありか",
-        "称名寺と時宗の宝物"
-      ],
-      "needs_review": []
-    },
-    "インターネットミュージアム": {
-      "ok": true,
-      "scraped": 22,
       "error": null,
       "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [],
+      "needs_review": []
+    },
+    "インターネットミュージアム": {
+      "ok": true,
+      "scraped": 24,
+      "error": null,
+      "added": 1,
+      "updated": 0,
+      "skipped_budget": 0,
+      "detail_errors": 0,
+      "added_titles": [
+        "髙橋伸行 つむじとへそのお"
+      ],
       "needs_review": []
     },
     "原画展.info": {
@@ -41,12 +40,24 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "爆走兄弟レッツ&ゴー!! POP UP SHOP"
+      ],
       "needs_review": [
+        {
+          "title": "バンドリ! × GiGO キャンペーン2026 12月24日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/bang-dream-prize-gigo-campaign-mygo-ave-mujica-2026/",
+          "reason": "会場が愛知か判断できない: 対象のGiGOグループのお店"
+        },
+        {
+          "title": "にじさんじ カフェ in タワレコカフェ3店舗 12月24日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/nijisanji-cafe-tower-records-cafe-2026/",
+          "reason": "会場が確定していない: TOWER RECORDS CAFE 名古屋栄スカイル店"
+        },
         {
           "title": "マケイン 小悪魔 POP UP SHOP in TSUTAYA 12月18日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/makeine-koakuma-tsutaya-popup-2026/",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -233,28 +233,6 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127599",
       "dateEnd": "2026-12-25"
-    },
-    {
-      "title": "薬屋のひとりごと × グラッテ ハロウィン",
-      "date": "2026-11-14",
-      "dateEnd": "2026-12-10",
-      "venue": "アニメイトグラッテ 名古屋",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/kusuriya-halloween-fair-gratte-2026/"
-    },
-    {
-      "date": "2026-11-19",
-      "dateEnd": "2026-12-10",
-      "title": "ALIEN STAGE × アニメイトカフェ",
-      "venue": "アニメイトカフェ名古屋",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "原画展を併設。全日程抽選予約制（web受付）。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/alien-stage-cafe-animate-cafe-exhibition-2026/"
     },
     {
       "date": "2026-11-20",
@@ -708,6 +686,17 @@
       "url": "https://collabo-cafe.com/events/collabo/jormungand-20th-anniv-hub-collabo-2027/"
     },
     {
+      "date": "2027-01-08",
+      "title": "髙橋伸行 つむじとへそのお",
+      "venue": "清須市はるひ美術館",
+      "city": "清須市",
+      "category": "展覧会",
+      "note": "",
+      "src": "museum_or_jp",
+      "url": "https://www.museum.or.jp/event/128038",
+      "dateEnd": "2027-02-25"
+    },
+    {
       "date": "2027-01-09",
       "title": "友澤健太郎展 「FLOWER CONTRAST」",
       "venue": "STUDIO 894",
@@ -838,6 +827,17 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127514",
       "dateEnd": "2027-04-04"
+    },
+    {
+      "date": "2027-02-08",
+      "title": "爆走兄弟レッツ&ゴー!! POP UP SHOP",
+      "venue": "丸善 名古屋本店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/lets-and-go-30th-exh-popup-nagoya-shibuya-fukuoka-2027/",
+      "dateEnd": "2027-03-08"
     },
     {
       "date": "2027-02-10",
