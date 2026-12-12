@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "sources": {
     "artscape": {
       "ok": true,
@@ -16,13 +16,11 @@
       "ok": true,
       "scraped": 24,
       "error": null,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "髙橋伸行 つむじとへそのお"
-      ],
+      "added_titles": [],
       "needs_review": []
     },
     "原画展.info": {
@@ -40,14 +38,17 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "爆走兄弟レッツ&ゴー!! POP UP SHOP"
-      ],
+      "added_titles": [],
       "needs_review": [
+        {
+          "title": "にゃんこ大戦争展 in 名古屋 / 有楽町 2027年1月9日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/battlecats-exhibition-nagoya-yurakucho-2027/",
+          "reason": "1行に複数の会場: イベンティファイ / ファミリーマート"
+        },
         {
           "title": "バンドリ! × GiGO キャンペーン2026 12月24日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/bang-dream-prize-gigo-campaign-mygo-ave-mujica-2026/",
