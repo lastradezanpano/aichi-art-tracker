@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -103,17 +103,6 @@
       "url": "https://artscape.jp/exhibitions/76583/"
     },
     {
-      "date": "2026-10-08",
-      "dateEnd": "2026-12-13",
-      "title": "旅する侯爵 徳川義親",
-      "venue": "徳川美術館",
-      "city": "名古屋市",
-      "category": "歴史",
-      "note": "博物学者としても知られた尾張徳川家19代・義親の旅と収集を辿る。",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event?area=pref-23"
-    },
-    {
       "date": "2026-10-10",
       "dateEnd": "2026-12-20",
       "title": "夢見る建築―中国古代の明器に宿る建築の断片",
@@ -180,17 +169,6 @@
       "url": "https://www.museum.toyota.aichi.jp/exhibition/"
     },
     {
-      "date": "2026-10-30",
-      "dateEnd": "2026-12-13",
-      "title": "没後100年記念 ビゲロー 幻のコレクションと近代日本画の夜明け",
-      "venue": "愛知県美術館",
-      "city": "名古屋市",
-      "category": "絵画",
-      "note": "米国人収集家ウィリアム・ビゲローの「幻のコレクション」がまとまって公開される貴重な機会。",
-      "src": "apmoa",
-      "url": "https://apmoa.museum/exhibition"
-    },
-    {
       "date": "2026-11-03",
       "title": "海を渡ったクリスマス",
       "venue": "名古屋陶磁器会館",
@@ -255,17 +233,6 @@
       "note": "",
       "src": "outermost",
       "url": "https://www.outermosterm.com/2026-2027-chubu-exhibition-schedule/"
-    },
-    {
-      "date": "2026-11-21",
-      "dateEnd": "2026-12-13",
-      "title": "負けヒロインが多すぎる! ポップアップストア",
-      "venue": "ゲーマーズ名古屋店",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/makeine-pop-up-store-gamers-tokyo-aichi-osaka-2026/"
     },
     {
       "date": "2026-11-24",
@@ -387,17 +354,6 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/kodocha-muffler-jacket-add-info-popup-loft-vol2-2026/",
       "dateEnd": "2026-12-20"
-    },
-    {
-      "date": "2026-12-04",
-      "dateEnd": "2026-12-13",
-      "title": "ガールズバンドクライ POP UP SHOP",
-      "venue": "メロンブックス名古屋店",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/girls-band-cry-sukajan-popup-kotobukiya-melonbooks-2026/"
     },
     {
       "date": "2026-12-05",
@@ -621,6 +577,17 @@
     },
     {
       "date": "2026-12-23",
+      "title": "アニマル横町 デニム ver. ストア in アニメイト全国5店舗",
+      "venue": "アニメイト名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/aniyoko-denim-pop-up-store-animate-2026/",
+      "dateEnd": "2027-01-17"
+    },
+    {
+      "date": "2026-12-23",
       "title": "第2弾期間 ノベルティ引換",
       "venue": "オアシス21iセンター (名古屋・栄)",
       "city": "名古屋市",
@@ -772,6 +739,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/dkomusu-odekake-collection-popup-marui-2026/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "back number POP-UP STORE “Grateful Yesterdays”",
+      "venue": "グローバルゲート",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/backnumber-grateful-yesterdays-popup-store-2026/",
+      "dateEnd": "2027-01-31"
     },
     {
       "title": "『とらドラ!』原作20周年記念フェア in アニメイト",

@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-13",
+  "checked_at": "2026-12-14",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 26,
+      "scraped": 25,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -14,7 +14,7 @@
     },
     "インターネットミュージアム": {
       "ok": true,
-      "scraped": 24,
+      "scraped": 22,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -38,12 +38,25 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 2,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "アニマル横町 デニム ver. ストア in アニメイト全国5店舗",
+        "back number POP-UP STORE “Grateful Yesterdays”"
+      ],
       "needs_review": [
+        {
+          "title": "クロミ × ららぽーと名古屋みなとアクルス 12月26日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/kuromi-lalaport-nagoya-minato-aquls-2026-2027/",
+          "reason": "愛知会場の期間を1つに確定できない"
+        },
+        {
+          "title": "黒執事 20周年 グラッテ アニメイト12店舗で12月14日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/kuroshitsuji-cafe-gratte-20th-2026-2027/",
+          "reason": "会場が愛知か判断できない: アニメイトグラッテ 全国12店舗"
+        },
         {
           "title": "にゃんこ大戦争展 in 名古屋 / 有楽町 2027年1月9日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/battlecats-exhibition-nagoya-yurakucho-2027/",
