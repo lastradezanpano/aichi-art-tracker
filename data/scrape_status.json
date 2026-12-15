@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-16",
   "sources": {
     "artscape": {
       "ok": true,
@@ -38,13 +38,12 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 2,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [
-        "アニマル横町 デニム ver. ストア in アニメイト全国5店舗",
-        "back number POP-UP STORE “Grateful Yesterdays”"
+        "TVアニメ『進撃の巨人』 POP UP SHOP 再響 by WIT STUDIO"
       ],
       "needs_review": [
         {

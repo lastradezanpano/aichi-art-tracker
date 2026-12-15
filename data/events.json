@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -268,17 +268,6 @@
       "url": "https://collabo-cafe.com/events/collabo/meitantei-precure-cafe-sweets-paradise-2026/"
     },
     {
-      "date": "2026-11-26",
-      "dateEnd": "2026-12-14",
-      "title": "ししわたクッキング Collaboration Cafe in SMILE BASE CAFE（ホロライブ）",
-      "venue": "SMILE BASE CAFE 名古屋栄店",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/hololive-cafe-smile-base-cafe-shishiwata-cooking-2026/"
-    },
-    {
       "date": "2026-11-27",
       "title": "ちいかわクリニック",
       "venue": "名古屋PARCO 東館 PARCO BOX",
@@ -368,17 +357,6 @@
     },
     {
       "date": "2026-12-05",
-      "title": "ちろぴのクエスト!!～キミと巡る冒険の旅～",
-      "venue": "名古屋グローバルゲート",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/tiropino-quest-popup-marui-2026/",
-      "dateEnd": "2026-12-14"
-    },
-    {
-      "date": "2026-12-05",
       "dateEnd": "2027-01-24",
       "title": "特別展「葬送のかたち－弥生墳墓と古墳－」",
       "venue": "安城市歴史博物館",
@@ -398,17 +376,6 @@
       "note": "12/31〜1/3は店休日。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/kano-eiko-eikogo-cafe-and-gallery-vol2-2026-2027/"
-    },
-    {
-      "date": "2026-12-09",
-      "dateEnd": "2026-12-15",
-      "title": "「君の好きは無敵」POP UP SHOP in 名古屋",
-      "venue": "ジェイアール名古屋タカシマヤ 8F 中央エスカレーター横 特設会場",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/kiminosukihamuteki-dec-popup-shop-jr-nagoya-takashimaya-2026/"
     },
     {
       "date": "2026-12-10",
@@ -838,6 +805,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/spyfamily-masquerade-popup-ip-shoten-2026/",
       "dateEnd": "2027-03-31"
+    },
+    {
+      "date": "2027-04-06",
+      "title": "TVアニメ『進撃の巨人』 POP UP SHOP 再響 by WIT STUDIO",
+      "venue": "TSUTAYA BOOKSTORE 則武新町",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/attack-on-titan-saikyou-rebuild-popup-ip-shoten-2026/",
+      "dateEnd": "2027-04-20"
     },
     {
       "date": "2027-04-29",
