@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-16",
-  "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
+  "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
     {
@@ -532,6 +532,17 @@
       "dateEnd": "2027-01-03"
     },
     {
+      "date": "2026-12-19",
+      "title": "コミックガルド10周年記念 ポップアップストア",
+      "venue": "ゲーマーズ名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/comic-gardo-10th-anniv-popup-gamers-2026/",
+      "dateEnd": "2027-01-05"
+    },
+    {
       "title": "バンドリ! アワーノーツ × グラッテ",
       "date": "2026-12-21",
       "dateEnd": "2027-01-31",
@@ -618,6 +629,17 @@
       "note": "原作20周年記念。開催店舗は変更の場合あり。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/jormungand-20th-anniv-hub-collabo-2027/"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "可哀想に!ギラギラサーカス団 in VILLAGE VANGUARD",
+      "venue": "イオンモール大高",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/kawaisouni-giragira-circus-tour-popup-village-vanguard-2026/",
+      "dateEnd": "2027-01-17"
     },
     {
       "date": "2027-01-08",
