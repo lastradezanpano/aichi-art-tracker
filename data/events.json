@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -323,6 +323,17 @@
       "url": "https://collabo-cafe.com/events/collabo/wind-breaker-cafe-sweets-paradise-vol2-2026/"
     },
     {
+      "date": "2026-12-03",
+      "title": "ドラゴンクエストモンスターズ4 × SQUARE ENIX CAFE",
+      "venue": "SQUARE ENIX POP UP CAFE NAGOYA（栄）",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/dragonquest-monsters4-sqex-cafe-2026-2027/",
+      "dateEnd": "2027-01-28"
+    },
+    {
       "date": "2026-12-04",
       "title": "こどものおもちゃ POP UP STORE in ロフト vol.2",
       "venue": "栄ロフト",
@@ -356,6 +367,17 @@
       "url": "https://artscape.jp/exhibitions/81284/"
     },
     {
+      "date": "2026-12-08",
+      "title": "ユーリ!!! on ICE 10周年 グラッテ",
+      "venue": "アニメイトグラッテ 名古屋",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "12/25から後半の絵柄に切り替え。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/yuri-on-ice-cafe-gratte-10th-anniversary-2026-2027/",
+      "dateEnd": "2027-01-12"
+    },
+    {
       "title": "EIKO!GO!! × and GALLERY「EIKO!Cafe」第2弾",
       "date": "2026-12-09",
       "dateEnd": "2027-01-06",
@@ -387,6 +409,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/primagi-honey-christmas-popup-sanseido-2026/",
       "dateEnd": "2026-12-25"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "〈物語〉シリーズ POPUP STORE in 名古屋",
+      "venue": "三省堂書店 名古屋本店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/monogatari-alice-popup-store-sanseido-nagoya-2026/",
+      "dateEnd": "2027-01-11"
     },
     {
       "date": "2026-12-11",
@@ -431,6 +464,28 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/hatsune-miku-pop-up-store-hands-2026/",
       "dateEnd": "2027-01-10"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝 カフェ",
+      "venue": "Collabo_Index 名古屋PARCO店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-cafe-boxcafe-2026-2027/",
+      "dateEnd": "2027-01-17"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "白銀の城 × Gratte 第1弾",
+      "venue": "アニメイトグラッテ 名古屋",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "名古屋はラテ・クッキーのみ（アイスなし）。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/silverpalace-cafe-gratte-1st-2026/",
+      "dateEnd": "2027-01-24"
     },
     {
       "date": "2026-12-12",
@@ -497,6 +552,28 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/hello-kitty-sweets-market-chocolate-lovers-popup-2026/",
       "dateEnd": "2026-12-30"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "「ピンクハートジャム」Collaboration Cafe in SMILE BASE CAFE",
+      "venue": "SMILE BASE CAFE 名古屋栄店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "12/30は2部までの営業。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/phj-cafe-smile-base-cafe-2026/",
+      "dateEnd": "2026-12-30"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "うたプリ × グラッテ シャニライ発売記念",
+      "venue": "アニメイトグラッテ 名古屋",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "名古屋はラテ・クッキーのみ。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/utapri-cafe-gratte-shining-live-switch-2026-2027/",
+      "dateEnd": "2027-01-24"
     },
     {
       "title": "ヘタリア World★Stars HAPPY ANNIVERSARY CAFÉ リバイバル×Gratte",
@@ -566,6 +643,28 @@
     },
     {
       "date": "2026-12-24",
+      "title": "にじさんじ × TOWER RECORDS CAFE コラボカフェ",
+      "venue": "TOWER RECORDS CAFE 名古屋栄スカイル店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "予約制。前期12/24〜1/11、後期1/12〜1/24。12/31〜1/4は休業。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/nijisanji-cafe-tower-records-cafe-2026/",
+      "dateEnd": "2027-01-24"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "大穢 × グラッテ",
+      "venue": "アニメイトグラッテ 名古屋",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "名古屋はラテ・クッキーのみ（アイスなし）。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/ooe-cafe-gratte-switch-2026-2027/",
+      "dateEnd": "2027-01-24"
+    },
+    {
+      "date": "2026-12-24",
       "title": "学園アイドルマスター ポップアップストア 2026 ～Gearbeat Concerto～",
       "venue": "名古屋駅前店",
       "city": "名古屋市",
@@ -573,6 +672,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/gakuen-idolmaster-gearbeat-concerto-popup-2026/",
+      "dateEnd": "2027-01-11"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "クロミ × ららぽーと名古屋みなとアクルス「#アクルス クロミ化計画」",
+      "venue": "ららぽーと名古屋みなとアクルス",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "対象店舗でのお買い物でノベルティ配布、館内装飾・フォトスポットあり。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/kuromi-lalaport-nagoya-minato-aquls-2026-2027/",
       "dateEnd": "2027-01-11"
     },
     {
@@ -609,6 +719,17 @@
       "url": "https://collabo-cafe.com/events/collabo/onegai-aipri-buzzlium-cafe-sharecafe-2026/"
     },
     {
+      "date": "2027-01-07",
+      "title": "ヘタリア World★Stars Collaboration Cafe in SMILE BASE CAFE",
+      "venue": "SMILE BASE CAFE 名古屋栄店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/hetalia-cafe-smile-base-cafe-2027/",
+      "dateEnd": "2027-01-19"
+    },
+    {
       "title": "ヨルムンガンド × HUB コラボ",
       "date": "2027-01-08",
       "dateEnd": "2027-01-24",
@@ -640,6 +761,17 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/128038",
       "dateEnd": "2027-02-25"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "みんなで出撃!にゃんこ大戦争展",
+      "venue": "名古屋コンベンションホール 4階",
+      "city": "名古屋市",
+      "category": "アニメ・原画展",
+      "note": "土日祝のみ開催。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/battlecats-exhibition-nagoya-yurakucho-2027/",
+      "dateEnd": "2027-01-24"
     },
     {
       "date": "2027-01-09",
