@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18",
+  "checked_at": "2026-12-19",
   "sources": {
     "artscape": {
       "ok": true,
@@ -45,9 +45,9 @@
       "added_titles": [],
       "needs_review": [
         {
-          "title": "クロミ × ららぽーと名古屋みなとアクルス 12月26日より開催!",
-          "url": "https://collabo-cafe.com/events/collabo/kuromi-lalaport-nagoya-minato-aquls-2026-2027/",
-          "reason": "愛知会場の期間を1つに確定できない"
+          "title": "転スラ × スイパラ 1月21日より4店舗でコラボカフェ開催!",
+          "url": "https://collabo-cafe.com/events/collabo/tensura-cafe-sweets-paradise-2027/",
+          "reason": "会場が確定していない: コラボカフェ4店舗(東京・大阪・愛知)"
         },
         {
           "title": "黒執事 20周年 グラッテ アニメイト12店舗で12月14日より開催!",
@@ -55,34 +55,9 @@
           "reason": "会場が愛知か判断できない: アニメイトグラッテ 全国12店舗"
         },
         {
-          "title": "にゃんこ大戦争展 in 名古屋 / 有楽町 2027年1月9日より開催!",
-          "url": "https://collabo-cafe.com/events/collabo/battlecats-exhibition-nagoya-yurakucho-2027/",
-          "reason": "1行に複数の会場: イベンティファイ / ファミリーマート"
-        },
-        {
           "title": "バンドリ! × GiGO キャンペーン2026 12月24日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/bang-dream-prize-gigo-campaign-mygo-ave-mujica-2026/",
           "reason": "会場が愛知か判断できない: 対象のGiGOグループのお店"
-        },
-        {
-          "title": "にじさんじ カフェ in タワレコカフェ3店舗 12月24日より開催!",
-          "url": "https://collabo-cafe.com/events/collabo/nijisanji-cafe-tower-records-cafe-2026/",
-          "reason": "会場が確定していない: TOWER RECORDS CAFE 名古屋栄スカイル店"
-        },
-        {
-          "title": "マケイン 小悪魔 POP UP SHOP in TSUTAYA 12月18日より開催!",
-          "url": "https://collabo-cafe.com/events/collabo/makeine-koakuma-tsutaya-popup-2026/",
-          "reason": "愛知の会場が複数(3か所)"
-        },
-        {
-          "title": "ピンクハートジャム カフェ in 3都市 12月10日よりコラボ開催!",
-          "url": "https://collabo-cafe.com/events/collabo/phj-cafe-smile-base-cafe-2026/",
-          "reason": "会場が愛知か判断できない: 店舗ページ"
-        },
-        {
-          "title": "白銀の城 × グラッテ 第1弾 12月11日よりアニメイトで開催!",
-          "url": "https://collabo-cafe.com/events/collabo/silverpalace-cafe-gratte-1st-2026/",
-          "reason": "1行に複数の会場: アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡"
         },
         {
           "title": "ボンボンドロップシール POP UP in 13会場 2027年1月より開催!",
@@ -90,44 +65,9 @@
           "reason": "会場が確定していない: 全国13会場(大阪・新宿・仙台・広島・博多・札幌・京都・金沢・名古屋・上野・熊本・徳島・有楽町)"
         },
         {
-          "title": "物語シリーズ ポップアップストア in 名古屋 12月11日より開催!",
-          "url": "https://collabo-cafe.com/events/collabo/monogatari-alice-popup-store-sanseido-nagoya-2026/",
-          "reason": "愛知の会場が複数(2か所)"
-        },
-        {
           "title": "BBNEXDO × GiGO 12月18日より限定景品とたい焼き登場!",
           "url": "https://collabo-cafe.com/events/collabo/boynextdoor-bbnexdo-shop-tieup-gigo-2026/",
           "reason": "会場が愛知か判断できない: 対象店舗(特設ページで案内)"
-        },
-        {
-          "title": "ヘタリア カフェ in 名古屋・大阪・池袋 1月7日よりコラボ開催!",
-          "url": "https://collabo-cafe.com/events/collabo/hetalia-cafe-smile-base-cafe-2027/",
-          "reason": "会場が確定していない: 店舗ページ"
-        },
-        {
-          "title": "劇場版 薬屋のひとりごと カフェ 12月11日より4店舗で順次開催!",
-          "url": "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-cafe-boxcafe-2026-2027/",
-          "reason": "愛知会場の期間を1つに確定できない"
-        },
-        {
-          "title": "ドラクエモンスターズ4 × スクエニカフェ 12月3日より4店舗で開催!",
-          "url": "https://collabo-cafe.com/events/collabo/dragonquest-monsters4-sqex-cafe-2026-2027/",
-          "reason": "会場欄が住所表記: 愛知県名古屋市中区錦3丁目19-21 安心お宿 Nagoya Man&Woman"
-        },
-        {
-          "title": "大穢 × グラッテ 12月24日よりSwitch発売記念で開催!",
-          "url": "https://collabo-cafe.com/events/collabo/ooe-cafe-gratte-switch-2026-2027/",
-          "reason": "1行に複数の会場: アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡"
-        },
-        {
-          "title": "ユーリ!!! on ICE 10周年 グラッテ 12月8日より開催!",
-          "url": "https://collabo-cafe.com/events/collabo/yuri-on-ice-cafe-gratte-10th-anniversary-2026-2027/",
-          "reason": "1行に複数の会場: アニメイトグラッテ アニメイト通り店・池袋本店・秋葉原ANNEX・渋谷・吉祥寺パ"
-        },
-        {
-          "title": "うたプリ × グラッテ 12月17日よりシャニライ発売記念で開催!",
-          "url": "https://collabo-cafe.com/events/collabo/utapri-cafe-gratte-shining-live-switch-2026-2027/",
-          "reason": "1行に複数の会場: アニメイトグラッテ池袋本店・秋葉原ANNEX・横浜ビブレ・名古屋・大阪日本橋・岡"
         }
       ]
     }
