@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-20",
   "sources": {
     "artscape": {
       "ok": true,
@@ -44,6 +44,11 @@
       "detail_errors": 0,
       "added_titles": [],
       "needs_review": [
+        {
+          "title": "Dr.STONE × スイパラ 1月28日より7店舗でコラボカフェ開催!",
+          "url": "https://collabo-cafe.com/events/collabo/dr-stone-cafe-sweets-paradise-2027/",
+          "reason": "1行に複数の会場: SoLaDo原宿店 / 町田モディ店 / 丸井大宮店 / 京都河原町OPA店 /"
+        },
         {
           "title": "転スラ × スイパラ 1月21日より4店舗でコラボカフェ開催!",
           "url": "https://collabo-cafe.com/events/collabo/tensura-cafe-sweets-paradise-2027/",
