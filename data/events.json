@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -92,28 +92,6 @@
       "url": "https://collabo-cafe.com/events/collabo/girls-und-panzer-pop-up-store-nagoya-animate-2026/"
     },
     {
-      "date": "2026-10-06",
-      "dateEnd": "2026-12-20",
-      "title": "所蔵企画展 画家とモデル",
-      "venue": "メナード美術館",
-      "city": "小牧市",
-      "category": "絵画",
-      "note": "約60点の所蔵作品で画家とモデルの関係を探る。",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/76583/"
-    },
-    {
-      "date": "2026-10-10",
-      "dateEnd": "2026-12-20",
-      "title": "夢見る建築―中国古代の明器に宿る建築の断片",
-      "venue": "愛知県陶磁美術館",
-      "city": "瀬戸市",
-      "category": "建築・工芸",
-      "note": "古代中国の副葬品「明器」に表された建築の姿を読み解くユニークな視点の企画展。",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/75130/"
-    },
-    {
       "date": "2026-10-10",
       "title": "富田うしほ・潮児と西尾近代俳句",
       "venue": "西尾市資料館",
@@ -191,17 +169,6 @@
       "url": "https://artscape.jp/exhibitions/80286/"
     },
     {
-      "title": "『NO.6』×カラオケの鉄人 SPECIAL COLLABORATION",
-      "date": "2026-11-05",
-      "dateEnd": "2026-12-20",
-      "venue": "カラオケの鉄人 コラボミックス 名古屋名駅店",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "15周年コラボ。名駅店のコンセプトルームは11/25〜12/16。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/no6-shop-tieup-karatetsu-15th-2026/"
-    },
-    {
       "date": "2026-11-10",
       "title": "希少植物カンアオイを描く ボタニカルアート展",
       "venue": "名古屋大学博物館",
@@ -269,17 +236,6 @@
     },
     {
       "date": "2026-11-27",
-      "title": "ちいかわクリニック",
-      "venue": "名古屋PARCO 東館 PARCO BOX",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/chiikawa-clinic-popup-kiddyland-2026/",
-      "dateEnd": "2026-12-20"
-    },
-    {
-      "date": "2026-11-27",
       "title": "館蔵品展「いのち息づく書」",
       "venue": "春日井市道風記念館",
       "city": "春日井市",
@@ -332,28 +288,6 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/dragonquest-monsters4-sqex-cafe-2026-2027/",
       "dateEnd": "2027-01-28"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "こどものおもちゃ POP UP STORE in ロフト vol.2",
-      "venue": "栄ロフト",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/kodocha-muffler-jacket-add-info-popup-loft-vol2-2026/",
-      "dateEnd": "2026-12-20"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "『僕のヒーローアカデミア』10周年 × bones store POP UP",
-      "venue": "名古屋PARCO",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/heroaca-10th-bones-store-popup-ikebukuro-nagoya-2026/",
-      "dateEnd": "2026-12-20"
     },
     {
       "date": "2026-12-05",
@@ -489,17 +423,6 @@
     },
     {
       "date": "2026-12-12",
-      "dateEnd": "2026-12-20",
-      "title": "しぐれうい in 中部電力MIRAI TOWER",
-      "venue": "中部電力MIRAI TOWER 3F 特設会場",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/shigure-ui-chubu-electric-mirai-tower-2026/"
-    },
-    {
-      "date": "2026-12-12",
       "dateEnd": "2027-01-31",
       "title": "パンダコパンダ展",
       "venue": "名古屋PARCO 西館8F PARCO HALL",
@@ -541,6 +464,17 @@
       "note": "10:00〜18:30（最終入場18:00）。12/31・1/1休み。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/conanten-anime-30th-anniversary-exhibition-nagoya2026/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "渡辺崋山と松林桂月",
+      "venue": "田原市博物館",
+      "city": "田原市",
+      "category": "歴史・博物",
+      "note": "",
+      "src": "artscape",
+      "url": "https://artscape.jp/exhibitions/86371/",
+      "dateEnd": "2027-02-14"
     },
     {
       "date": "2026-12-16",

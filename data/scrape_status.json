@@ -1,20 +1,22 @@
 {
-  "checked_at": "2026-12-20",
+  "checked_at": "2026-12-21",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 25,
+      "scraped": 24,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "渡辺崋山と松林桂月"
+      ],
       "needs_review": []
     },
     "インターネットミュージアム": {
       "ok": true,
-      "scraped": 22,
+      "scraped": 21,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -44,6 +46,11 @@
       "detail_errors": 0,
       "added_titles": [],
       "needs_review": [
+        {
+          "title": "ワールドトリガー × スイパラ 1.27より8店舗でコラボカフェ開催!",
+          "url": "https://collabo-cafe.com/events/collabo/world-trigger-cafe-sweets-paradise-2027/",
+          "reason": "開催概要の表(期間・会場)が見つからない"
+        },
         {
           "title": "Dr.STONE × スイパラ 1月28日より7店舗でコラボカフェ開催!",
           "url": "https://collabo-cafe.com/events/collabo/dr-stone-cafe-sweets-paradise-2027/",
