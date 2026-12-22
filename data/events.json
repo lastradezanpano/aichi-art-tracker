@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -156,17 +156,6 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127012",
       "dateEnd": "2026-12-25"
-    },
-    {
-      "date": "2026-11-04",
-      "dateEnd": "2026-12-21",
-      "title": "塩川いづみ展「12」",
-      "venue": "STUDIO 894",
-      "city": "瀬戸市",
-      "category": "現代美術・イラスト",
-      "note": "干支や星座をモチーフにした陶の立体・タイル作品。11/8に作家トークあり。",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/80286/"
     },
     {
       "date": "2026-11-10",
@@ -829,6 +818,17 @@
       "dateEnd": "2027-02-02"
     },
     {
+      "date": "2027-01-28",
+      "title": "第五人格 × スイパラ",
+      "venue": "COLLABO PARADISE 名古屋パルコ店(愛知)",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/identity-v-cafe-collabo-paradise-valentine-2027/",
+      "dateEnd": "2027-02-21"
+    },
+    {
       "date": "2027-01-29",
       "title": "セカイノコトワリ――私たちの時代の美術",
       "venue": "愛知県美術館",
@@ -893,6 +893,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/attack-on-titan-saikyou-rebuild-popup-ip-shoten-2026/",
       "dateEnd": "2027-04-20"
+    },
+    {
+      "date": "2027-04-24",
+      "title": "Identity V Elegant Easter Garden オンリーショップ in アニメイト",
+      "venue": "名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/identity-v-elegant-easter-garden-onlyshop-animate-ikebukuro-2027/",
+      "dateEnd": "2027-05-09"
     },
     {
       "date": "2027-04-29",

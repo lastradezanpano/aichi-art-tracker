@@ -1,17 +1,15 @@
 {
-  "checked_at": "2026-12-21",
+  "checked_at": "2026-12-22",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 24,
+      "scraped": 23,
       "error": null,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "渡辺崋山と松林桂月"
-      ],
+      "added_titles": [],
       "needs_review": []
     },
     "インターネットミュージアム": {
@@ -40,12 +38,30 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 2,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "Identity V Elegant Easter Garden オンリーショップ in アニメイト",
+        "第五人格 × スイパラ"
+      ],
       "needs_review": [
+        {
+          "title": "サンリオ Hello NAGOYA in 名古屋栄三越 12月26日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/sanrio-hello-nagoya-event-sakae-mitsukoshi-2026/",
+          "reason": "愛知の会場が複数(2か所)"
+        },
+        {
+          "title": "ILLIT「DEARLIT」 × スイパラ 12月23日よりコラボカフェ開催!",
+          "url": "https://collabo-cafe.com/events/collabo/dearlit-cafe-sweets-paradise-2026/",
+          "reason": "1行に複数の会場: SoLaDo原宿店・名古屋パルコ店・天王寺ミオ店・町田モディ店・横浜ビブレ店・丸"
+        },
+        {
+          "title": "ティニピン Hearts2Hearts LIMITED STORE in 愛知 12月25日開催!",
+          "url": "https://collabo-cafe.com/events/collabo/catchteenieping-hearts2hearts-limited-store-nagoya-parco-2026/",
+          "reason": "愛知の会場が複数(2か所)"
+        },
         {
           "title": "ワールドトリガー × スイパラ 1.27より8店舗でコラボカフェ開催!",
           "url": "https://collabo-cafe.com/events/collabo/world-trigger-cafe-sweets-paradise-2027/",
