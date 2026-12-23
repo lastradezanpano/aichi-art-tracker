@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "sources": {
     "artscape": {
       "ok": true,
-      "scraped": 23,
+      "scraped": 22,
       "error": null,
       "added": 0,
       "updated": 0,
@@ -43,10 +43,15 @@
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [
-        "Identity V Elegant Easter Garden オンリーショップ in アニメイト",
-        "第五人格 × スイパラ"
+        "葬送のフリーレン ビックカメラ&アニメガ×ソフマップ 先行販売フェア",
+        "愛知・名古屋"
       ],
       "needs_review": [
+        {
+          "title": "ゲゲゲの謎 × JR東海 推し旅 1月22日より名古屋で開催!",
+          "url": "https://collabo-cafe.com/events/collabo/gegege-no-nazo-jr-central-oshi-tabi-nagoya-2027/",
+          "reason": "開催概要の表(期間・会場)が見つからない"
+        },
         {
           "title": "サンリオ Hello NAGOYA in 名古屋栄三越 12月26日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/sanrio-hello-nagoya-event-sakae-mitsukoshi-2026/",

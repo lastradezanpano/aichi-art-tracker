@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -167,17 +167,6 @@
       "src": "museum_or_jp",
       "url": "https://www.museum.or.jp/event/127599",
       "dateEnd": "2026-12-25"
-    },
-    {
-      "date": "2026-11-20",
-      "dateEnd": "2026-12-22",
-      "title": "BLEACH カフェ",
-      "venue": "名古屋PARCO",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "人気マンガ・アニメ『BLEACH』のコラボカフェ。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/bleach-cafe-the-guest-cafe-osaka-nagoya-2026/"
     },
     {
       "date": "2026-11-21",
@@ -423,17 +412,6 @@
     },
     {
       "date": "2026-12-12",
-      "title": "名づけようのないバザール",
-      "venue": "ギャラリーサンセリテ",
-      "city": "豊橋市",
-      "category": "展覧会",
-      "note": "",
-      "src": "artscape",
-      "url": "https://artscape.jp/exhibitions/85044/",
-      "dateEnd": "2026-12-22"
-    },
-    {
-      "date": "2026-12-12",
       "title": "夢色パティシエール ポップアップストア in ロフト全国4店舗",
       "venue": "栄ロフト",
       "city": "名古屋市",
@@ -629,6 +607,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/nijisanji-cafe-sweets-paradise-vol17-2026-2027/"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "葬送のフリーレン ビックカメラ&アニメガ×ソフマップ 先行販売フェア",
+      "venue": "アニメガ×ソフマップ名古屋駅西店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/frieren-irasutoya-bkub-biccamera-animega-fair-2026/",
+      "dateEnd": "2027-01-17"
     },
     {
       "title": "テレビアニメ『おねがいアイプリ』おねがい★バズリウムカフェ at 洒落CAFE",
@@ -871,6 +860,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/chiikawa-9090-gal-2nd-popup-tour-2027/",
       "dateEnd": "2027-02-21"
+    },
+    {
+      "date": "2027-02-19",
+      "title": "愛知・名古屋",
+      "venue": "洒落CAFE 名古屋セントラルパーク店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/wind-breaker-cafe-sharecafe-dark-style-2027/",
+      "dateEnd": "2027-02-28"
     },
     {
       "date": "2027-03-12",
