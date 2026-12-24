@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -719,6 +719,28 @@
       "dateEnd": "2027-02-07"
     },
     {
+      "date": "2027-01-15",
+      "title": "TVアニメ『家庭教師ヒットマンREBORN!』 POP UP SHOP in ロフト",
+      "venue": "栄ロフト",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/reborn-chocomint-popup-loft-2027/",
+      "dateEnd": "2027-01-31"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "桃源暗鬼 POP UP SHOP IN TOWER RECORDS Vol.2",
+      "venue": "名古屋パルコ店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/tougen-anki-vampire-popup-tower-records-2027/",
+      "dateEnd": "2027-01-24"
+    },
+    {
       "date": "2027-01-16",
       "title": "20世紀北欧デザインの巨匠 スティグ・リンドベリ展",
       "venue": "愛知県陶磁美術館",
@@ -882,6 +904,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/spyfamily-masquerade-popup-ip-shoten-2026/",
       "dateEnd": "2027-03-31"
+    },
+    {
+      "date": "2027-03-19",
+      "title": "愛知・名古屋",
+      "venue": "洒落CAFE 名古屋セントラルパーク店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/symphogear-cafe-sharecafe-colorful-apron-2027/",
+      "dateEnd": "2027-03-23"
     },
     {
       "date": "2027-04-06",

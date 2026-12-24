@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23",
+  "checked_at": "2026-12-24",
   "sources": {
     "artscape": {
       "ok": true,
@@ -38,13 +38,14 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 2,
+      "added": 3,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [
-        "葬送のフリーレン ビックカメラ&アニメガ×ソフマップ 先行販売フェア",
-        "愛知・名古屋"
+        "愛知・名古屋",
+        "桃源暗鬼 POP UP SHOP IN TOWER RECORDS Vol.2",
+        "TVアニメ『家庭教師ヒットマンREBORN!』 POP UP SHOP in ロフト"
       ],
       "needs_review": [
         {
