@@ -522,6 +522,17 @@
     },
     {
       "date": "2026-12-23",
+      "dateEnd": "2027-01-11",
+      "title": "ILLIT「DEARLIT」CAFE in SWEETS PARADISE",
+      "venue": "スイーツパラダイス 名古屋パルコ店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "7店舗開催のうち愛知は名古屋パルコ店。12/31・1/1は店休日。予約はスイーツパラダイスアプリのみ。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/dearlit-cafe-sweets-paradise-2026/"
+    },
+    {
+      "date": "2026-12-23",
       "title": "アニマル横町 デニム ver. ストア in アニメイト全国5店舗",
       "venue": "アニメイト名古屋店",
       "city": "名古屋市",
@@ -574,6 +585,28 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/gakuen-idolmaster-gearbeat-concerto-popup-2026/",
       "dateEnd": "2027-01-11"
+    },
+    {
+      "date": "2026-12-25",
+      "dateEnd": "2026-12-30",
+      "title": "「キャッチ!ティニピン」×Hearts2Hearts コラボアイテム販売",
+      "venue": "名古屋PARCO 東館B1F PARCO BOX",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "10:00〜20:00。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/catchteenieping-hearts2hearts-limited-store-nagoya-parco-2026"
+    },
+    {
+      "date": "2026-12-26",
+      "dateEnd": "2027-01-04",
+      "title": "Hello NAGOYA Hello Sanrio characters",
+      "venue": "名古屋栄三越 3階 特設会場",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "10:00〜19:00（12/31・1/4は17時まで）。1/1は店舗休業日。コラボ商品は会場では見本のみで、販売は三越伊勢丹オンラインストア。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/sanrio-hello-nagoya-event-sakae-mitsukoshi-2026"
     },
     {
       "date": "2026-12-26",
@@ -829,6 +862,17 @@
       "dateEnd": "2027-02-02"
     },
     {
+      "date": "2027-01-27",
+      "dateEnd": "2027-02-21",
+      "title": "ワールドトリガーカフェ in SWEETS PARADISE",
+      "venue": "スイーツパラダイス 名古屋スパイラルタワーズ店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "8店舗開催のうち愛知は名古屋スパイラルタワーズ店。予約はスイーツパラダイスアプリのみ。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/world-trigger-cafe-sweets-paradise-2027"
+    },
+    {
       "date": "2027-01-28",
       "title": "第五人格 × スイパラ",
       "venue": "COLLABO PARADISE 名古屋パルコ店(愛知)",
@@ -862,6 +906,17 @@
       "dateEnd": "2027-04-04"
     },
     {
+      "date": "2027-02-06",
+      "dateEnd": "2027-02-17",
+      "title": "転生したらスライムだった件 CAFE in SWEETS PARADISE ～テンペスト迎賓館でのおもてなし～",
+      "venue": "COLLABO PARADISE 名古屋栄店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "4店舗開催のうち愛知は名古屋栄店。予約はスイーツパラダイスアプリのみ。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/tensura-cafe-sweets-paradise-2027"
+    },
+    {
       "date": "2027-02-08",
       "title": "爆走兄弟レッツ&ゴー!! POP UP SHOP",
       "venue": "丸善 名古屋本店",
@@ -882,6 +937,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/chiikawa-9090-gal-2nd-popup-tour-2027/",
       "dateEnd": "2027-02-21"
+    },
+    {
+      "date": "2027-02-19",
+      "dateEnd": "2027-03-08",
+      "title": "TVアニメ『Dr.STONE』× SWEETS PARADISE",
+      "venue": "スイーツパラダイス 名古屋パルコ店",
+      "city": "名古屋市",
+      "category": "コラボカフェ",
+      "note": "7店舗開催のうち愛知は名古屋パルコ店。予約はスイーツパラダイスアプリのみ。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/dr-stone-cafe-sweets-paradise-2027"
     },
     {
       "date": "2027-02-19",
