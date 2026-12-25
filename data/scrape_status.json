@@ -16,13 +16,11 @@
       "ok": true,
       "scraped": 22,
       "error": null,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [
-        "トヨタ博物館 ナイトミュージアム"
-      ],
+      "added_titles": [],
       "needs_review": []
     },
     "原画展.info": {
@@ -45,14 +43,9 @@
       "skipped_budget": 0,
       "detail_errors": 0,
       "added_titles": [
-        "『Lamento -BEYOND THE VOID-』フェア2027 ～ラブラブラメント学園～"
+        "CITY HUNTER POP UP STORE -Midnight Rendezvous- in 愛知"
       ],
       "needs_review": [
-        {
-          "title": "ゲゲゲの謎 × JR東海 推し旅 1月22日より名古屋で開催!",
-          "url": "https://collabo-cafe.com/events/collabo/gegege-no-nazo-jr-central-oshi-tabi-nagoya-2027/",
-          "reason": "開催概要の表(期間・会場)が見つからない"
-        },
         {
           "title": "サンリオ Hello NAGOYA in 名古屋栄三越 12月26日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/sanrio-hello-nagoya-event-sakae-mitsukoshi-2026/",
