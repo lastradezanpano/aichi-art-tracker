@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -255,6 +255,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/wind-breaker-cafe-sweets-paradise-vol2-2026/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "トヨタ博物館 ナイトミュージアム",
+      "venue": "トヨタ博物館",
+      "city": "長久手市",
+      "category": "歴史・博物",
+      "note": "",
+      "src": "museum_or_jp",
+      "url": "https://www.museum.or.jp/event/128293",
+      "dateEnd": "2027-02-28"
     },
     {
       "date": "2026-12-03",
@@ -992,6 +1003,17 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/attack-on-titan-saikyou-rebuild-popup-ip-shoten-2026/",
       "dateEnd": "2027-04-20"
+    },
+    {
+      "date": "2027-04-10",
+      "title": "『Lamento -BEYOND THE VOID-』フェア2027 ～ラブラブラメント学園～",
+      "venue": "名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/lamento-lovelove-lamento-gakuen-fair-animate-2027/",
+      "dateEnd": "2027-05-05"
     },
     {
       "date": "2027-04-24",

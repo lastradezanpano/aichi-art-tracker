@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24",
+  "checked_at": "2026-12-25",
   "sources": {
     "artscape": {
       "ok": true,
@@ -14,13 +14,15 @@
     },
     "インターネットミュージアム": {
       "ok": true,
-      "scraped": 21,
+      "scraped": 22,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "トヨタ博物館 ナイトミュージアム"
+      ],
       "needs_review": []
     },
     "原画展.info": {
@@ -38,11 +40,13 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "『Lamento -BEYOND THE VOID-』フェア2027 ～ラブラブラメント学園～"
+      ],
       "needs_review": [
         {
           "title": "ゲゲゲの謎 × JR東海 推し旅 1月22日より名古屋で開催!",
@@ -88,11 +92,6 @@
           "title": "ボンボンドロップシール POP UP in 13会場 2027年1月より開催!",
           "url": "https://collabo-cafe.com/events/collabo/bonbon-drop-seal-2nd-popup-store-2027/",
           "reason": "会場が確定していない: 全国13会場(大阪・新宿・仙台・広島・博多・札幌・京都・金沢・名古屋・上野・熊本・徳島・有楽町)"
-        },
-        {
-          "title": "BBNEXDO × GiGO 12月18日より限定景品とたい焼き登場!",
-          "url": "https://collabo-cafe.com/events/collabo/boynextdoor-bbnexdo-shop-tieup-gigo-2026/",
-          "reason": "会場が愛知か判断できない: 対象店舗(特設ページで案内)"
         }
       ]
     }
