@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -57,17 +57,6 @@
       "src": "artscape",
       "url": "https://artscape.jp/exhibitions/74792/",
       "dateEnd": "2027-03-19"
-    },
-    {
-      "date": "2026-10-01",
-      "title": "名大の彩りよりどりみどり",
-      "venue": "名古屋大学博物館",
-      "city": "名古屋市",
-      "category": "歴史・博物",
-      "note": "",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event/126922",
-      "dateEnd": "2026-12-25"
     },
     {
       "date": "2026-10-01",
@@ -145,28 +134,6 @@
       "note": "",
       "src": "outermost",
       "url": "https://www.museum.toyota.aichi.jp/exhibition/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "海を渡ったクリスマス",
-      "venue": "名古屋陶磁器会館",
-      "city": "愛知県名古屋市",
-      "category": "工芸・陶芸",
-      "note": "",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event/127012",
-      "dateEnd": "2026-12-25"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "希少植物カンアオイを描く ボタニカルアート展",
-      "venue": "名古屋大学博物館",
-      "city": "名古屋市",
-      "category": "歴史・博物",
-      "note": "",
-      "src": "museum_or_jp",
-      "url": "https://www.museum.or.jp/event/127599",
-      "dateEnd": "2026-12-25"
     },
     {
       "date": "2026-11-21",
@@ -321,17 +288,6 @@
       "note": "館内のコーヒーショップでコラボメニューあり",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/osamu-goods-50th-exhibition-nagoya-2026-2027/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "ワッチャプリマジ! POP UP SHOP はに～クリスマス駅",
-      "venue": "三省堂書店 名古屋本店",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/primagi-honey-christmas-popup-sanseido-2026/",
-      "dateEnd": "2026-12-25"
     },
     {
       "date": "2026-12-11",
@@ -827,6 +783,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/lala-50th-anniversary-exhibition-matsuzakaya-nagoya-2027/"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "SideM ドラスタ × HUB",
+      "venue": "HUB名古屋栄錦通り店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/idolmaster-sidem-shop-tieup-hub-dramatic-stars-2027/",
+      "dateEnd": "2027-02-07"
     },
     {
       "date": "2027-01-22",
