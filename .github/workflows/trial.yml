@@ -14,4 +14,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/test_update_events.py
-      - run: python scripts/compare_trial.py
+      - run: python scripts/dry_trial.py
