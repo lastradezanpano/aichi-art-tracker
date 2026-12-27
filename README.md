@@ -23,6 +23,7 @@
 - 同じ展覧会が別の情報源にも載っている場合は、「（仮）」「没後○年」「企画展」などの付け足しを除いた名前と会期の重なりで同一と判定し、二重に載せない。
 - 日付が確定していない展示（例:「会期：公式サイト参照」）は載せない。
 - 取得に失敗した情報源があっても既存データは消さない。結果は `data/scrape_status.json` に残る。
+- コラボカフェ.comの表の見出しが「愛知・名古屋」のように地域名だけのときは記事のタイトルを名前に使い、「名古屋店」のように店名の一部だけのときは記事に出てくるチェーン名を補う。名前・会場・市町村のどれかを確定できないものは載せずに `needs_review` に回す（2026-12-27〜）。
 - コラボカフェ.comで会場が複数・会期が会場ごとに違う等、自動で確定できない記事は `data/scrape_status.json` の `needs_review` に記録され、Claudeの定期タスク（`update_prompt.md` の手順）が確認して追加する。
 
 ## 構成
@@ -31,6 +32,7 @@
 - `data/events.json` … イベントデータ
 - `data/scrape_status.json` … 毎回の実行結果。失敗調査はまずここを見る
 - `scripts/update_events.py` … 自動取得・更新スクリプト（標準ライブラリのみ）
+- `scripts/test_update_events.py` … コラボカフェ.comの読み取りの確認（通信なし。`python scripts/test_update_events.py`）。読み取りを直したら実行する
 - `.github/workflows/update-and-deploy.yml` … 毎日の自動更新と公開
 - `sources.json` … 情報源一覧
 - `update_prompt.md` … 手動補完用のClaude Code向け手順
