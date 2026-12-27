@@ -304,7 +304,7 @@
       "date": "2026-12-11",
       "title": "うちゃ ポップアップストア in ヴィレヴァン全国6店舗",
       "venue": "ヴィレッジヴァンガード mozo ワンダーシティ店",
-      "city": "",
+      "city": "名古屋市",
       "category": "ポップアップ・グッズ",
       "note": "",
       "src": "collabo_cafe",
@@ -511,7 +511,7 @@
     },
     {
       "date": "2026-12-23",
-      "title": "第2弾期間 ノベルティ引換",
+      "title": "リコリス・リコイル × JR東海 リコリコプロヂュース 東海道の旅！（第2弾 ノベルティ引換）",
       "venue": "オアシス21iセンター (名古屋・栄)",
       "city": "名古屋市",
       "category": "ポップアップ・グッズ",
@@ -545,7 +545,7 @@
     {
       "date": "2026-12-24",
       "title": "学園アイドルマスター ポップアップストア 2026 ～Gearbeat Concerto～",
-      "venue": "名古屋駅前店",
+      "venue": "アイドルマスター オフィシャルショップ 名古屋駅前店",
       "city": "名古屋市",
       "category": "ポップアップ・グッズ",
       "note": "",
@@ -754,7 +754,7 @@
     {
       "date": "2027-01-15",
       "title": "桃源暗鬼 POP UP SHOP IN TOWER RECORDS Vol.2",
-      "venue": "名古屋パルコ店",
+      "venue": "TOWER RECORDS 名古屋パルコ店",
       "city": "名古屋市",
       "category": "ポップアップ・グッズ",
       "note": "",
@@ -962,7 +962,7 @@
     },
     {
       "date": "2027-02-19",
-      "title": "愛知・名古屋",
+      "title": "TVアニメ『WIND BREAKER』 DARK STYLE CAFE at 洒落CAFE",
       "venue": "洒落CAFE 名古屋セントラルパーク店",
       "city": "名古屋市",
       "category": "コラボカフェ",
@@ -983,8 +983,19 @@
       "dateEnd": "2027-03-31"
     },
     {
+      "date": "2027-03-13",
+      "dateEnd": "2027-03-28",
+      "title": "劇場版『ゾンビランドサガ ゆめぎんがパラダイス』アニメイトフェア",
+      "venue": "アニメイト名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "全国5店舗で開催（愛知は名古屋店のみ）。対象グッズを税込1,100円買うごとに、フィルム風イラストカード（全8種）を1枚配布。",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/zombielandsaga-decora-animate-fair-2026/"
+    },
+    {
       "date": "2027-03-19",
-      "title": "愛知・名古屋",
+      "title": "TVアニメ『戦姫絶唱シンフォギアXV』カラフルエプロンカフェ at 洒落CAFE",
       "venue": "洒落CAFE 名古屋セントラルパーク店",
       "city": "名古屋市",
       "category": "コラボカフェ",
