@@ -1,0 +1,17 @@
+name: Trial (read only)
+on:
+  push:
+    branches: ["test/collabo-reading"]
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/test_update_events.py
+      - run: python scripts/compare_trial.py
