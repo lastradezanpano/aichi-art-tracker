@@ -598,6 +598,17 @@
       "dateEnd": "2027-02-15"
     },
     {
+      "date": "2026-12-26",
+      "dateEnd": "2027-01-04",
+      "title": "劇場版「虎に翼」公開記念 特別展",
+      "venue": "名古屋栄三越 3階 特設会場",
+      "city": "名古屋市",
+      "category": "展覧会",
+      "note": "入場無料。10:00〜19:00（12/31・1/4は17時まで）。1/1は店舗休業日。パネル展示、劇中で使われた小道具、フォトスポット。",
+      "src": "名古屋栄三越(公式)",
+      "url": "https://www.mitsukoshi.mistore.jp/nagoya/event_calendar/toranitsubasa_movie.html"
+    },
+    {
       "title": "にじさんじカフェ in SWEETS PARADISE 第17弾",
       "date": "2026-12-29",
       "dateEnd": "2027-01-24",
@@ -1007,7 +1018,7 @@
     {
       "date": "2027-04-24",
       "title": "Identity V Elegant Easter Garden オンリーショップ in アニメイト",
-      "venue": "名古屋店",
+      "venue": "アニメイト名古屋店",
       "city": "名古屋市",
       "category": "ポップアップ・グッズ",
       "note": "",
