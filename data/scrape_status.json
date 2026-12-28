@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27",
+  "checked_at": "2026-12-28",
   "sources": {
     "artscape": {
       "ok": true,
@@ -44,6 +44,11 @@
       "detail_errors": 0,
       "added_titles": [],
       "needs_review": [
+        {
+          "title": "仮面ライダーマイス 新春グッズ 1.1より仮面ライダーストアで発売!",
+          "url": "https://collabo-cafe.com/events/collabo/kamen-rider-myth-new-year-goods-2027/",
+          "reason": "開催概要の表(期間・会場)が見つからない"
+        },
         {
           "title": "サンリオ Hello NAGOYA in 名古屋栄三越 12月26日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/sanrio-hello-nagoya-event-sakae-mitsukoshi-2026/",

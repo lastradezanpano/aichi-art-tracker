@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -169,17 +169,6 @@
       "url": "https://collabo-cafe.com/events/collabo/sqex-popup-cafe-grandmenu-yokohama-osaka-nagoya-2026-2027/"
     },
     {
-      "title": "『名探偵プリキュア!』COLLABORATION CAFE in スイパラ",
-      "date": "2026-11-26",
-      "dateEnd": "2026-12-27",
-      "venue": "COLLABO PARADISE 名古屋パルコ店",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/meitantei-precure-cafe-sweets-paradise-2026/"
-    },
-    {
       "date": "2026-11-27",
       "title": "館蔵品展「いのち息づく書」",
       "venue": "春日井市道風記念館",
@@ -192,17 +181,6 @@
     },
     {
       "date": "2026-11-28",
-      "dateEnd": "2026-12-27",
-      "title": "ダンガンロンパ15周年記念展",
-      "venue": "テレピアホール（東桜1丁目）",
-      "city": "名古屋市",
-      "category": "原画展",
-      "note": "ダンガンロンパ15周年記念展の名古屋開催。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/danganronpa-15th-anniversary-exhibition-nagoya2026/"
-    },
-    {
-      "date": "2026-11-28",
       "title": "館蔵品展「○○をさがせ！ －見えないものの だいそうさく！－」",
       "venue": "高浜市やきものの里かわら美術館・図書館",
       "city": "高浜市",
@@ -211,17 +189,6 @@
       "src": "artscape",
       "url": "https://artscape.jp/exhibitions/84026/",
       "dateEnd": "2027-02-14"
-    },
-    {
-      "title": "WIND BREAKER × スイーツパラダイス 第2弾",
-      "date": "2026-12-01",
-      "dateEnd": "2026-12-27",
-      "venue": "スイーツパラダイス 名古屋スパイラルタワーズ店",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/wind-breaker-cafe-sweets-paradise-vol2-2026/"
     },
     {
       "date": "2026-12-01",
@@ -324,17 +291,6 @@
     },
     {
       "date": "2026-12-11",
-      "title": "チアリステイルズ POP-UP STORE",
-      "venue": "名古屋PARCO",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/cheeristails-1st-popup-shinsaibashi-parco-2026/",
-      "dateEnd": "2026-12-27"
-    },
-    {
-      "date": "2026-12-11",
       "title": "初音ミク Patchwork Parade Ver. ストア in 全国7ヵ所",
       "venue": "ハンズ 名古屋店",
       "city": "名古屋市",
@@ -376,17 +332,6 @@
       "note": "高畑勲・宮崎駿の初期作品「パンダコパンダ」の設定画・原画を紹介する体験型展覧会。",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/panda-kopanda-gengaten-tenjikai-nagoya-parco-2026/"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "夢色パティシエール ポップアップストア in ロフト全国4店舗",
-      "venue": "栄ロフト",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/yumepati-pop-up-store-loft-2026/",
-      "dateEnd": "2026-12-27"
     },
     {
       "date": "2026-12-12",
