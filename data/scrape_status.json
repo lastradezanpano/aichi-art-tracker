@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28",
+  "checked_at": "2026-12-29",
   "sources": {
     "artscape": {
       "ok": true,
@@ -38,12 +38,19 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "ネガティヴハッピィ 2.5周年記念アニメイトフェア～PRIVATE SHOT～"
+      ],
       "needs_review": [
+        {
+          "title": "Dr.STONE × スイパラ 描き下ろし&コラボメニュー解禁!",
+          "url": "https://collabo-cafe.com/events/collabo/dr-stone-suipara-menu-tokuten-2027/",
+          "reason": "開催概要の表(期間・会場)が見つからない"
+        },
         {
           "title": "仮面ライダーマイス 新春グッズ 1.1より仮面ライダーストアで発売!",
           "url": "https://collabo-cafe.com/events/collabo/kamen-rider-myth-new-year-goods-2027/",

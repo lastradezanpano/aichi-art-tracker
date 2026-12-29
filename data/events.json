@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -794,6 +794,17 @@
       "note": "",
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/toradora-kemomimi-maid-20th-fair-animate-2027/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "ネガティヴハッピィ 2.5周年記念アニメイトフェア～PRIVATE SHOT～",
+      "venue": "アニメイト名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/negahapi-private-shot-fair-animate-2027/",
+      "dateEnd": "2027-02-14"
     },
     {
       "date": "2027-01-23",
