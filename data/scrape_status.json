@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30",
+  "checked_at": "2026-12-31",
   "sources": {
     "artscape": {
       "ok": true,
@@ -38,11 +38,13 @@
       "ok": true,
       "scraped": 48,
       "error": null,
-      "added": 0,
+      "added": 1,
       "updated": 0,
       "skipped_budget": 0,
       "detail_errors": 0,
-      "added_titles": [],
+      "added_titles": [
+        "-Formal Style-フェア"
+      ],
       "needs_review": [
         {
           "title": "Dr.STONE × スイパラ 描き下ろし&コラボメニュー解禁!",
@@ -57,11 +59,6 @@
         {
           "title": "サンリオ Hello NAGOYA in 名古屋栄三越 12月26日より開催!",
           "url": "https://collabo-cafe.com/events/collabo/sanrio-hello-nagoya-event-sakae-mitsukoshi-2026/",
-          "reason": "愛知の会場が複数(2か所)"
-        },
-        {
-          "title": "ティニピン Hearts2Hearts LIMITED STORE in 愛知 12月25日開催!",
-          "url": "https://collabo-cafe.com/events/collabo/catchteenieping-hearts2hearts-limited-store-nagoya-parco-2026/",
           "reason": "愛知の会場が複数(2か所)"
         },
         {

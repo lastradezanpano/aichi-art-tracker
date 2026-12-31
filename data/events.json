@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "last_updated_note": "GitHub Actionsでartscape・インターネットミュージアム・原画展.info・コラボカフェ.comを自動取得（それ以外の情報源はClaudeの定期確認分を維持）",
   "artifact_url": "https://claude.ai/artifact/553CN1tWTdnJD3oWQDpKmA",
   "events": [
@@ -356,28 +356,6 @@
       "dateEnd": "2027-02-14"
     },
     {
-      "date": "2026-12-16",
-      "title": "HELLO KITTY’S SWEETS MARKET-Chocolate lovers-",
-      "venue": "松坂屋名古屋店",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/hello-kitty-sweets-market-chocolate-lovers-popup-2026/",
-      "dateEnd": "2026-12-30"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "「ピンクハートジャム」Collaboration Cafe in SMILE BASE CAFE",
-      "venue": "SMILE BASE CAFE 名古屋栄店",
-      "city": "名古屋市",
-      "category": "コラボカフェ",
-      "note": "12/30は2部までの営業。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/phj-cafe-smile-base-cafe-2026/",
-      "dateEnd": "2026-12-30"
-    },
-    {
       "date": "2026-12-17",
       "title": "うたプリ × グラッテ シャニライ発売記念",
       "venue": "アニメイトグラッテ 名古屋",
@@ -497,17 +475,6 @@
       "src": "collabo_cafe",
       "url": "https://collabo-cafe.com/events/collabo/gakuen-idolmaster-gearbeat-concerto-popup-2026/",
       "dateEnd": "2027-01-11"
-    },
-    {
-      "date": "2026-12-25",
-      "dateEnd": "2026-12-30",
-      "title": "「キャッチ!ティニピン」×Hearts2Hearts コラボアイテム販売",
-      "venue": "名古屋PARCO 東館B1F PARCO BOX",
-      "city": "名古屋市",
-      "category": "ポップアップ・グッズ",
-      "note": "10:00〜20:00。",
-      "src": "collabo_cafe",
-      "url": "https://collabo-cafe.com/events/collabo/catchteenieping-hearts2hearts-limited-store-nagoya-parco-2026"
     },
     {
       "date": "2026-12-26",
@@ -860,6 +827,17 @@
       "src": "artscape",
       "url": "https://artscape.jp/exhibitions/84399/",
       "dateEnd": "2027-04-04"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "-Formal Style-フェア",
+      "venue": "アニメイト名古屋店",
+      "city": "名古屋市",
+      "category": "ポップアップ・グッズ",
+      "note": "",
+      "src": "collabo_cafe",
+      "url": "https://collabo-cafe.com/events/collabo/diaace-formal-style-fair-animate-2027/",
+      "dateEnd": "2027-02-21"
     },
     {
       "date": "2027-02-06",
