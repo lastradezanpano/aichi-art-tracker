@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01",
+  "checked_at": "2027-01-02",
   "sources": {
     "artscape": {
       "ok": true,
@@ -44,6 +44,11 @@
       "detail_errors": 0,
       "added_titles": [],
       "needs_review": [
+        {
+          "title": "スパリク Casual POP UP STORE 1月12日より開催!",
+          "url": "https://collabo-cafe.com/events/collabo/sparklink-stars-casual-popup-store-2027/",
+          "reason": "開催概要の表(期間・会場)が見つからない"
+        },
         {
           "title": "Dr.STONE × スイパラ 描き下ろし&コラボメニュー解禁!",
           "url": "https://collabo-cafe.com/events/collabo/dr-stone-suipara-menu-tokuten-2027/",
